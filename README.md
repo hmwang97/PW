@@ -1,6 +1,6 @@
 # MIMO OTA Probe Weighting
 
-This repository contains the open-source core code for the paper "Efficient and Robust Probe Weighting for MIMO OTA Testing via Support-Set Optimization," which was submitted to IEEE AWPL.
+This repository contains the open-source core code for the paper "Efficient and Robust Probe Weighting for MIMO OTA Testing via Support-Set Optimization," which was submitted to the IEEE AP-S conference.
 
 ## Files
 
